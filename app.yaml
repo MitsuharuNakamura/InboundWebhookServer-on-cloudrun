@@ -1,0 +1,13 @@
+runtime: nodejs18
+
+# Cloud Run設定
+service: sendgrid-inbound-parse
+
+# 環境変数（実際の値はCloud Runコンソールまたはgcloudコマンドで設定）
+env_variables:
+  NODE_ENV: "production"
+
+# 自動スケーリング設定
+automatic_scaling:
+  min_instances: 0
+  max_instances: 100
